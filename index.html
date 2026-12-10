@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Лабораторна робота №3 — DOM та BOM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Лабораторна робота №3: DOM та BOM</h1></header>
+<main>
+
+<section id="task1">
+  <h2>Завдання 1. Список задач (DOM Tree Manipulation)</h2>
+  <form id="todo-form">
+    <input type="text" id="todo-input" placeholder="Нова задача" required aria-label="Текст задачі">
+    <button type="submit">Додати</button>
+  </form>
+  <div class="filters" id="filters">
+    <button type="button" data-filter="all" class="active">Усі</button>
+    <button type="button" data-filter="active">Активні</button>
+    <button type="button" data-filter="done">Виконані</button>
+  </div>
+  <ul id="todo-list"></ul>
+</section>
+
+<section id="task2">
+  <h2>Завдання 2. Тест продуктивності (DocumentFragment)</h2>
+  <div class="filters">
+    <button type="button" id="run-a">Варіант А: пряма вставка</button>
+    <button type="button" id="run-b">Варіант Б: DocumentFragment</button>
+    <button type="button" id="clear-bench">Очистити таблицю</button>
+  </div>
+  <ul id="bench-result"></ul>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>№</th><th>Назва</th><th>Значення</th></tr></thead>
+      <tbody id="bench-body"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="task3">
+  <h2>Завдання 3. SPA-роутер (History API)</h2>
+  <nav id="tabs" aria-label="Вкладки">
+    <a href="?tab=home" data-tab="home">Головна</a>
+    <a href="?tab=profile" data-tab="profile">Профіль</a>
+    <a href="?tab=settings" data-tab="settings">Налаштування</a>
+  </nav>
+  <div id="tab-content"></div>
+  <p>Поточний URL: <code id="current-url"></code></p>
+</section>
+
+<section id="task4">
+  <h2>Завдання 4. Делегування подій</h2>
+  <div id="container"></div>
+  <p id="fact-output">Натисніть на картку.</p>
+</section>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>
